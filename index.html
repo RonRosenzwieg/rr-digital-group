@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>R.R. DIGITAL GROUP LLC | Qualified Homeowner Estimates for Remodeling & ADU Contractors</title>
+  <meta name="description" content="R.R. DIGITAL GROUP LLC partners with licensed U.S. kitchen, bath, and ADU contractors to book exclusive, pre-qualified homeowner estimates on a pay-per-show basis." />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --green: #10b981;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: #60a5fa; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 17, 32, 0.92);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px 0;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .brand { font-size: 1.1rem; font-weight: 800; letter-spacing: 0.4px; color: #fff; }
+    .brand span { color: var(--green); }
+    .nav-links { display: flex; gap: 20px; font-size: 0.9rem; align-items: center; }
+    .btn {
+      display: inline-block;
+      background: var(--green);
+      color: #052e16;
+      font-weight: 700;
+      padding: 12px 22px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      font-size: 0.96rem;
+    }
+    .btn:hover { opacity: 0.92; text-decoration: none; }
+    .btn-outline {
+      background: transparent;
+      color: #fff;
+      border: 1px solid var(--border);
+    }
+    .hero {
+      padding: 64px 0 48px;
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.4);
+      color: #6ee7b7;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    h1 {
+      font-size: clamp(1.9rem, 4vw, 3rem);
+      line-height: 1.15;
+      margin-bottom: 18px;
+      max-width: 820px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+    .hero p {
+      color: var(--muted);
+      font-size: 1.08rem;
+      max-width: 680px;
+      margin: 0 auto 28px;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      margin: 36px 0 54px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px;
+    }
+    .card h3 { font-size: 1.05rem; margin-bottom: 8px; color: #fff; }
+    .card p { color: var(--muted); font-size: 0.93rem; }
+    .form-section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 32px;
+      max-width: 680px;
+      margin: 0 auto 64px;
+    }
+    .form-section h2 { font-size: 1.45rem; margin-bottom: 8px; }
+    .form-section .sub { color: var(--muted); font-size: 0.94rem; margin-bottom: 22px; }
+    .field { margin-bottom: 16px; }
+    label.field-label { display: block; font-size: 0.86rem; font-weight: 600; margin-bottom: 6px; color: #e2e8f0; }
+    input[type="text"], input[type="email"], input[type="tel"], select {
+      width: 100%;
+      padding: 11px 13px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: #fff;
+      font-size: 0.95rem;
+    }
+    .consent-box {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      background: rgba(30, 41, 59, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 12px;
+      font-size: 0.82rem;
+      color: #cbd5e1;
+    }
+    .consent-box input[type="checkbox"] {
+      margin-top: 3px;
+      min-width: 16px;
+      min-height: 16px;
+      cursor: pointer;
+    }
+    .legal-note { font-size: 0.8rem; color: var(--muted); margin: 12px 0 18px; }
+    .success-msg {
+      display: none;
+      margin-top: 16px;
+      padding: 16px;
+      background: rgba(16, 185, 129, 0.14);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      border-radius: 8px;
+      color: #a7f3d0;
+      font-size: 0.93rem;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0;
+      color: var(--muted);
+      font-size: 0.85rem;
+    }
+    .footer-grid {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">R.R. <span>DIGITAL GROUP</span> LLC</div>
+      <div class="nav-links">
+        <a href="#how-it-works">How It Works</a>
+        <a href="#contact">Book a Consultation</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="badge">Exclusive Territory Partner Model &bull; Licensed U.S. Contractors</div>
+      <h1>Qualified, Exclusive Homeowner Estimates Booked Directly Onto Your Calendar</h1>
+      <p>R.R. DIGITAL GROUP LLC helps licensed Kitchen &amp; Bath Remodelers, ADU Builders, and Residential Contractors across the United States add predictable, pre-qualified in-home estimates with zero monthly retainers.</p>
+      <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+        <a class="btn" href="#contact">Check Territory Availability</a>
+        <a class="btn btn-outline" href="https://api.leadconnectorhq.com/widget/bookings/ron-intro-call-rrdigital" target="_blank" rel="noopener">Schedule 5-Min Intro Call</a>
+      </div>
+    </section>
+
+    <section id="how-it-works" class="grid-3">
+      <div class="card">
+        <h3>1. 100% Exclusive Per Market</h3>
+        <p>We never share or resell homeowner inquiries. We partner strictly with one licensed contractor per service area so every estimate belongs exclusively to your crew.</p>
+      </div>
+      <div class="card">
+        <h3>2. Phone-Qualified Homeowners</h3>
+        <p>Every homeowner is verified for property ownership, project scope, local service area, and readiness for an in-person estimate before touching your calendar.</p>
+      </div>
+      <div class="card">
+        <h3>3. Performance-Aligned Pay-Per-Show</h3>
+        <p>No setup fees and no bloated monthly retainers. You maintain full ownership and control of your local ad account and only pay our fee after a qualified homeowner sits down with your team.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="form-section">
+      <h2>Check Availability in Your Service Area</h2>
+      <p class="sub">Enter your details below to request a brief consultation with R.R. DIGITAL GROUP LLC and check if your metro area is open.</p>
+
+      <form id="optinForm">
+        <div class="field">
+          <label class="field-label" for="fullName">Full Name *</label>
+          <input type="text" id="fullName" name="fullName" required placeholder="John Smith" />
+        </div>
+        <div class="field">
+          <label class="field-label" for="company">Company Name *</label>
+          <input type="text" id="company" name="company" required placeholder="Smith Remodeling LLC" />
+        </div>
+        <div class="field">
+          <label class="field-label" for="email">Business Email *</label>
+          <input type="email" id="email" name="email" required placeholder="john@smithremodeling.com" />
+        </div>
+        <div class="field">
+          <label class="field-label" for="phone">Mobile Phone Number *</label>
+          <input type="tel" id="phone" name="phone" required placeholder="(555) 123-4567" />
+        </div>
+        <div class="field">
+          <label class="field-label" for="specialty">Primary Specialty</label>
+          <select id="specialty" name="specialty">
+            <option value="Kitchen & Bath Remodeling">Kitchen &amp; Bath Remodeling</option>
+            <option value="ADU & Garage Conversions">ADU &amp; Garage Conversions</option>
+            <option value="General Contracting">General Contracting / Custom Homes</option>
+            <option value="HVAC & Home Services">HVAC &amp; Residential Trades</option>
+          </select>
+        </div>
+
+        <label class="consent-box">
+          <input type="checkbox" id="smsTransactional" name="smsTransactional" />
+          <span><strong>Transactional SMS Consent (Optional):</strong> By checking this box, I consent to receive non-marketing text messages from <strong>R.R. DIGITAL GROUP LLC</strong> regarding appointment confirmations, calendar reminders, and responses to my consultation inquiry. Message frequency varies. Message &amp; data rates may apply. Reply <strong>HELP</strong> for help or <strong>STOP</strong> to opt out at any time.</span>
+        </label>
+
+        <label class="consent-box">
+          <input type="checkbox" id="smsMarketing" name="smsMarketing" />
+          <span><strong>Marketing SMS Consent (Optional):</strong> By checking this box, I consent to receive occasional marketing and promotional text messages from <strong>R.R. DIGITAL GROUP LLC</strong> regarding open territory availability and partner updates. Message frequency varies. Message &amp; data rates may apply. Reply <strong>HELP</strong> for help or <strong>STOP</strong> to opt out at any time.</span>
+        </label>
+
+        <p class="legal-note">
+          Consent to receive SMS messages is not a condition of purchase or service. View our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.
+        </p>
+
+        <button type="submit" class="btn" style="width:100%;">Request Territory Check</button>
+
+        <div id="successMsg" class="success-msg">
+          <strong>Thank you!</strong> Your request has been received by R.R. DIGITAL GROUP LLC. Want to pick an exact time right now? <a href="https://api.leadconnectorhq.com/widget/bookings/ron-intro-call-rrdigital" target="_blank" rel="noopener" style="color:#fff; text-decoration:underline;">Book your 5-minute intro call here</a>.
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <strong style="color:#fff;">R.R. DIGITAL GROUP LLC</strong><br />
+        254 Chapman Rd, Ste 208, Newark, DE 19702, USA<br />
+        Phone: +1 (302) 637-1113 &bull; Email: <a href="mailto:rrosenzwieg@gmail.com">rrosenzwieg@gmail.com</a>
+      </div>
+      <div style="display:flex; gap:18px; align-items:flex-start;">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms &amp; Conditions</a>
+      </div>
+    </div>
+    <div class="container" style="margin-top:16px; font-size:0.78rem; color:#64748b;">
+      &copy; 2026 R.R. DIGITAL GROUP LLC. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('optinForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      document.getElementById('successMsg').style.display = 'block';
+    });
+  </script>
+</body>
+</html>
