@@ -188,7 +188,6 @@
       <p>R.R. DIGITAL GROUP LLC helps licensed Kitchen &amp; Bath Remodelers, ADU Builders, and Residential Contractors across the United States add predictable, pre-qualified in-home estimates with zero monthly retainers.</p>
       <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
         <a class="btn" href="#contact">Check Territory Availability</a>
-        <a class="btn btn-outline" href="https://api.leadconnectorhq.com/widget/bookings/ron-intro-call-rrdigital" target="_blank" rel="noopener">Schedule 5-Min Intro Call</a>
       </div>
     </section>
 
@@ -207,57 +206,12 @@
       </div>
     </section>
 
-    <section id="contact" class="form-section">
+    <section id="contact" class="form-section" style="text-align:center;">
       <h2>Check Availability in Your Service Area</h2>
-      <p class="sub">Enter your details below to request a brief consultation with R.R. DIGITAL GROUP LLC and check if your metro area is open.</p>
-
-      <form id="optinForm">
-        <div class="field">
-          <label class="field-label" for="fullName">Full Name *</label>
-          <input type="text" id="fullName" name="fullName" required placeholder="John Smith" />
-        </div>
-        <div class="field">
-          <label class="field-label" for="company">Company Name *</label>
-          <input type="text" id="company" name="company" required placeholder="Smith Remodeling LLC" />
-        </div>
-        <div class="field">
-          <label class="field-label" for="email">Business Email *</label>
-          <input type="email" id="email" name="email" required placeholder="john@smithremodeling.com" />
-        </div>
-        <div class="field">
-          <label class="field-label" for="phone">Mobile Phone Number *</label>
-          <input type="tel" id="phone" name="phone" required placeholder="(555) 123-4567" />
-        </div>
-        <div class="field">
-          <label class="field-label" for="specialty">Primary Specialty</label>
-          <select id="specialty" name="specialty">
-            <option value="Kitchen & Bath Remodeling">Kitchen &amp; Bath Remodeling</option>
-            <option value="ADU & Garage Conversions">ADU &amp; Garage Conversions</option>
-            <option value="General Contracting">General Contracting / Custom Homes</option>
-            <option value="HVAC & Home Services">HVAC &amp; Residential Trades</option>
-          </select>
-        </div>
-
-        <label class="consent-box">
-          <input type="checkbox" id="smsTransactional" name="smsTransactional" />
-          <span><strong>Transactional SMS Consent (Optional):</strong> By checking this box, I consent to receive non-marketing text messages from <strong>R.R. DIGITAL GROUP LLC</strong> regarding appointment confirmations, calendar reminders, and responses to my consultation inquiry. Message frequency varies. Message &amp; data rates may apply. Reply <strong>HELP</strong> for help or <strong>STOP</strong> to opt out at any time.</span>
-        </label>
-
-        <label class="consent-box">
-          <input type="checkbox" id="smsMarketing" name="smsMarketing" />
-          <span><strong>Marketing SMS Consent (Optional):</strong> By checking this box, I consent to receive occasional marketing and promotional text messages from <strong>R.R. DIGITAL GROUP LLC</strong> regarding open territory availability and partner updates. Message frequency varies. Message &amp; data rates may apply. Reply <strong>HELP</strong> for help or <strong>STOP</strong> to opt out at any time.</span>
-        </label>
-
-        <p class="legal-note">
-          Consent to receive SMS messages is not a condition of purchase or service. View our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.
-        </p>
-
-        <button type="submit" class="btn" style="width:100%;">Request Territory Check</button>
-
-        <div id="successMsg" class="success-msg">
-          <strong>Thank you!</strong> Your request has been received by R.R. DIGITAL GROUP LLC. Want to pick an exact time right now? <a href="https://api.leadconnectorhq.com/widget/bookings/ron-intro-call-rrdigital" target="_blank" rel="noopener" style="color:#fff; text-decoration:underline;">Book your 5-minute intro call here</a>.
-        </div>
-      </form>
+      <p class="sub" style="margin-bottom:18px;">Want to check if your metro area is open or request a consultation with R.R. DIGITAL GROUP LLC? Click the chat widget in the bottom-right corner to text with our team directly, or call us at <strong>+1 (302) 637-1113</strong>.</p>
+      <p class="legal-note" style="margin:0;">
+        SMS messaging is optional and requires explicit opt-in via our chat widget. Message frequency varies. Message &amp; data rates may apply. Reply <strong>HELP</strong> for help or <strong>STOP</strong> to opt out. View our <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.
+      </p>
     </section>
   </main>
 
@@ -278,11 +232,6 @@
     </div>
   </footer>
 
-  <script>
-    document.getElementById('optinForm').addEventListener('submit', function(e) {
-      e.preventDefault();
-      document.getElementById('successMsg').style.display = 'block';
-    });
-  </script>
+  <script src="https://widgets.leadconnectorhq.com/loader.js" data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js" data-widget-id="6b2be45bf6a086d5656ec248"></script>
 </body>
 </html>
